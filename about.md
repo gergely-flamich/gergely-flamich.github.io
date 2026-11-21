@@ -22,8 +22,7 @@ social: true  # includes social icons at the bottom of the page
 
 Hello there! I'm Gergely Flamich (pronounced <span style="font-style:italic;font-variant:small-caps; font-weight:400">gher - gey flah - mih</span>), but in English I usually go by Greg and my chosen Chinese name is 炎省身. I'm originally from Vác, Hungary. 
 
-From October 2026, I am a Research Scientist at [Isomorphic Labs](https://www.isomorphiclabs.com/). 
-More details to follow soon! 🧬
+From October 2026, I am a Research Scientist at [Isomorphic Labs](https://www.isomorphiclabs.com/) working on binding affinity prediciton 🧬.
 
 Between August 2025 and October 2026, I was an [Imperial College Research Fellow](https://www.imperial.ac.uk/research-and-innovation/research-office/funder-information/research-fellowships/icrf/), sponsored by [Deniz Gündüz](https://profiles.imperial.ac.uk/d.gunduz) and hosted at the [Information Processing and Communications Lab](https://www.imperial.ac.uk/information-processing-and-communications-lab/) at Imperial College London.
 Before that, I spent five months as a postdoctoral research associate in the same lab.
@@ -35,7 +34,7 @@ During the winter of 2024-2025, I worked with [David Vilar](https://research.goo
 
 From July 2022 until Dec 2022, I worked with [Lucas Theis](http://theis.io/) as a Student Researcher at Google Brain, during which time we developed [adaptive greedy rejection sampling and bits-back quantization](https://arxiv.org/abs/2304.10407).
 
-My research focuses on the theory of [relative entropy coding/channel simulation](https://www.repository.cam.ac.uk/items/22b78b91-ce53-44cb-86ac-83d812888aec) and its application to neural data compression. 
+My academic research focuses on the theory of [relative entropy coding/channel simulation](https://www.repository.cam.ac.uk/items/22b78b91-ce53-44cb-86ac-83d812888aec) and its application to neural data compression. 
 Relative entropy coding algorithms allow us to efficiently encode a random sample from both discrete and continuous distributions, and they are a natural alternative to quantization and entropy coding in lossy compression codecs.
 Furthermore, they bring unique advantages to lossy compression once we go beyond the standard rate-distortion framework: they allow us to design optimally efficient [artefact-free/perfectly realistic lossy compression](https://arxiv.org/abs/2206.08889) codecs using generative models and perform [differentially private federated learning](https://arxiv.org/abs/2111.00092) with optimal communication cost.
 Unfortunately, relative entropy coding hasn't seen widespread adoption, as all current algorithms are either too slow or have limited applicability.
