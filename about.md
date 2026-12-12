@@ -22,7 +22,7 @@ social: true  # includes social icons at the bottom of the page
 
 Hello there! I'm Gergely Flamich (pronounced <span style="font-style:italic;font-variant:small-caps; font-weight:400">gher - gey flah - mih</span>), but in English I usually go by Greg and my chosen Chinese name is 炎省身. I'm originally from Vác, Hungary. 
 
-From October 2026, I am a Research Scientist at [Isomorphic Labs](https://www.isomorphiclabs.com/) working on binding affinity prediciton 🧬.
+From October 2026, I am a Research Scientist at [Isomorphic Labs](https://www.isomorphiclabs.com/) working on binding affinity predicition 🧬.
 
 Between August 2025 and October 2026, I was an [Imperial College Research Fellow](https://www.imperial.ac.uk/research-and-innovation/research-office/funder-information/research-fellowships/icrf/), sponsored by [Deniz Gündüz](https://profiles.imperial.ac.uk/d.gunduz) and hosted at the [Information Processing and Communications Lab](https://www.imperial.ac.uk/information-processing-and-communications-lab/) at Imperial College London.
 Before that, I spent five months as a postdoctoral research associate in the same lab.
